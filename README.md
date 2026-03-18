@@ -146,6 +146,9 @@ Click the [VoltAgent Console](https://console.voltagent.dev) link in your termin
 - [Vercel AI](https://github.com/VoltAgent/voltagent/tree/main/examples/with-vercel-ai/) - Vercel AI SDK integration
 - [xsAI](https://github.com/VoltAgent/voltagent/tree/main/examples/with-xsai/) - xsAI provider
 
+## Community Projects
+- [manusilized](https://github.com/wd041216-bit/manusilized) - Open-source patch for OpenClaw that unlocks real-time token streaming, reliable Markdown-fallback tool calling, and context compression for local Ollama models (GLM-5, Qwen3, DeepSeek V3.2)
+
 ## Vector Database & RAG Examples
 - [Retrieval](https://github.com/VoltAgent/voltagent/tree/main/examples/with-retrieval/) - Basic RAG implementation
 - [Chroma](https://github.com/VoltAgent/voltagent/tree/main/examples/with-chroma/) - Chroma vector database
